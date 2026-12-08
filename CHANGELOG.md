@@ -1,10 +1,15 @@
 # Changelog
 
-## 1.1.0 — 2026-12-08
+## 1.2.0 — 2026-12-08
 
-- Added finding lead and asset reference capture.
-- Added URL credential, query-value, and fragment redaction.
-- Added Markdown and BountyOps JSON copy/export.
-- Added local Pro note library, reusable template, and English/Turkish text.
-- Added Gumroad license verification integration points; checkout stays disabled until configured.
-- Added privacy disclosures and extension icons.
+- Added local scope profiles with include/exclude hostname rules.
+- Added explicit-click selected-text and visible-screenshot capture.
+- Added report-ready Markdown and BountyOps-compatible JSON exports.
+- Added a local capture library and named reusable templates for Pro.
+- Added Turkish and English UI, privacy explanations, and a standalone install guide.
+- Kept checkout disabled until the seller product is configured.
+
+## 1.1.0
+
+- Added URL redaction, asset and finding references, JSON export, local template, and initial Pro billing scaffolding.
+

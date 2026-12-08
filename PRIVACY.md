@@ -1,28 +1,31 @@
 # Privacy notice
 
-BountyOps Browser Companion is designed to keep captured research context in the browser profile where it was created.
+BountyOps Browser Companion processes page information locally to help prepare security research notes.
 
-## Data handled
+## Data access and storage
 
-When you open the extension, it reads the active tab URL to prepare a page reference. It removes URL credentials, query parameter values, and fragments. A note you type and the sanitized reference are kept in the popup until you copy, download, or save them to the local Pro library.
+- When the popup opens, the extension reads the active tab's title and URL.
+- It accepts only ordinary HTTP and HTTPS pages. URL credentials are removed, query parameter values are replaced, and fragments are removed before the reference is shown or exported.
+- The extension reads selected page text only after you press **Add selected page text**.
+- It captures the visible tab only after you press **Capture visible screenshot**. The screenshot remains in the popup until you download it; the JSON export includes only its suggested filename.
+- Scope profiles, templates, language, license state, and optional saved captures use `chrome.storage.local` in the browser profile.
+- The capture library is limited to 200 entries. The extension does not sync this data to BountyOps or another server.
 
-Saved notes, the local Pro library, language choice, and note template are stored using the browser's local extension storage. They are not synchronized by this extension.
+## Network requests
 
-## External requests
+No captured page title, URL, note, selected text, or screenshot is sent to BountyOps, the extension author, or an analytics service. If and when Pro activation is configured, license verification sends the entered license key and public product ID to Gumroad. The current public configuration has no product ID or checkout URL, so purchase and activation are not live.
 
-The extension does not send captured page references or notes to BountyOps, Gumroad, or another server.
+## User control
 
-If license activation is configured and you choose to activate or revalidate a license, the extension sends the license key and product ID to Gumroad's license verification endpoint. Gumroad handles that request under its own privacy terms.
+You choose when to capture selected text or a screenshot, copy a note, download JSON/PNG, or save a local capture. Review all output for secrets, tokens, cookies, and personal information before sharing. Use **Clear Pro data** to remove the saved library, templates, and license state. Removing the extension also removes its browser-local storage.
 
 ## Permissions
 
-- activeTab: read the current tab URL after you open the extension.
-- clipboardWrite: copy a note or JSON when you press a copy button.
-- storage: keep preferences, license state, and locally saved notes in this browser profile.
-- https://api.gumroad.com/*: verify a license key when activation is configured.
+- `activeTab`: read the active tab after opening the popup and capture its visible screenshot after a button press.
+- `scripting`: read selected text in the active tab only after an explicit button press.
+- `storage`: save local preferences, scope profiles, templates, license state, and optional captures.
+- `clipboardWrite`: copy a note or JSON only when requested.
+- Gumroad host access: reserved for license verification after the seller configures Pro.
 
-No background page capture, browsing-history access, analytics, or BountyOps cloud account is used.
+Scope matching is a convenience reminder based on hostnames. It is not authorization and does not model paths, IP ranges, every wildcard convention, or program-specific rules.
 
-## Contact
-
-For privacy questions, open an issue in the [GitHub repository](https://github.com/mdurgun/bountyops-browser-companion/issues). Do not include private vulnerability details or account credentials.

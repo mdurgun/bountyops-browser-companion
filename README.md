@@ -1,49 +1,39 @@
 # BountyOps Browser Companion
 
-A lightweight Chromium extension for capturing sanitized page references and turning them into BountyOps-ready asset and finding notes.
-
-**[BountyOps live workspace](https://mdurgun.github.io/bountyops/) · [Main project](https://github.com/mdurgun/bountyops) · [Privacy notice](PRIVACY.md)**
+A Manifest V3 browser extension for authorized security research. It turns the page you are reviewing into a scope reminder and a portable evidence note for [BountyOps](https://mdurgun.github.io/bountyops/).
 
 ## What it does
 
-- Reads the active tab only after you open the extension.
-- Removes URL credentials, query values, and fragments before preparing a reference.
-- Creates either an asset reference or a finding lead with your note.
-- Copies a Markdown research note or BountyOps-compatible JSON, or downloads JSON to import later.
-- Keeps your local Pro library and reusable note template in the current browser profile.
-- Includes English and Turkish interface text.
+- Redacts URL credentials, query values, and fragments before displaying or exporting a page reference.
+- Checks the active hostname against local include and exclude rules. Exclusions take priority; wildcard rules cover subdomains, not the apex.
+- Captures selected page text only when you press the button.
+- Captures the visible tab screenshot only on request; download it separately after reviewing it for secrets and personal data.
+- Creates Markdown notes or BountyOps-compatible JSON for assets and finding leads.
+- Keeps scope profiles, language, templates, and optional saved captures in the browser profile.
 
-Scanner output is a lead for investigation; the extension does not verify vulnerabilities or authorize testing.
+The extension does **not** run scanners, send requests to targets, read pages in the background, prove authorization, or confirm vulnerabilities. Scope labels are reminders, not permission.
 
 ## Install from source
 
-This repository is the extension folder, so after downloading and extracting it, select the repository folder itself in your browser's **Load unpacked** dialog.
+1. Download this repository using **Code → Download ZIP**, then extract it.
+2. Open `chrome://extensions`, `brave://extensions`, or `edge://extensions`.
+3. Turn on **Developer mode** and select **Load unpacked**.
+4. Choose the extracted repository folder containing `manifest.json`.
+5. Pin the extension, open a normal HTTP/HTTPS page, and click the BountyOps icon.
 
-1. Download this repository using **Code → Download ZIP** and extract the archive.
-2. Open chrome://extensions in Chrome, brave://extensions in Brave, or edge://extensions in Edge.
-3. Enable **Developer mode** and choose **Load unpacked**.
-4. Select the extracted bountyops-browser-companion folder and pin the extension if you want quick access.
+The extension is not yet published in a browser store. Updates from GitHub require downloading and loading the new folder, or using **Reload** after replacing local files.
 
-The extension uses Manifest V3 and requires no build step. It is distributed as a source build and is not yet listed in the Chrome Web Store.
+## Free and planned Pro
 
-## Privacy
+Free includes sanitized page references, local scope checks, selected text and screenshot capture on click, Markdown notes, and BountyOps JSON export.
 
-Page references and notes are stored locally unless you copy or export them. The extension does not collect browsing history or capture tabs in the background. It strips credentials, query values, and fragments from the page URL.
+Pro is planned to add multiple scope profiles, a local capture library (up to 200 entries), and up to 20 reusable templates. Checkout and license activation are not active until the owner configures the seller product; the popup will say so. The planned price is $10 one time. Client-side license checks are not tamper-proof.
 
-License activation is not configured yet. When enabled, the extension will send the license key and product ID to Gumroad for verification; captured URLs and notes are not sent. See [PRIVACY.md](PRIVACY.md).
+## Data and privacy
 
-## Pro status
-
-The source includes a local Pro library and reusable note template. Checkout and license activation remain disabled until the maintainer configures a Gumroad product ID and public checkout URL in billing.js. No payment is currently available through this repository.
-
-The AGPL-licensed client code can be modified, including its local Pro check. Pro is offered as a maintained build and convenience, not as tamper-proof DRM.
-
-## Development
-
-Edit the files in the repository and reload the extension from the browser's extensions page. manifest.json describes the required permissions. The extension requests active-tab access only on user action; the Gumroad host permission is used only for license verification.
-
-Bug reports and focused contributions are welcome. Do not include credentials, cookies, private program data, or unredacted vulnerability evidence in public issues.
+See [PRIVACY.md](PRIVACY.md). Captures are not sent to BountyOps or a remote server. Exported JSON and screenshots are saved only when you choose to copy or download them.
 
 ## License
 
-Copyright (C) 2026 Muhammet Durgun. Licensed under [GNU Affero General Public License v3.0 or later](LICENSE).
+GNU Affero General Public License v3.0 or later. See [LICENSE](LICENSE).
+
