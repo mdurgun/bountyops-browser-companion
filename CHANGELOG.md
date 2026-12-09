@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — 2026-12-09
+
+- Configure the Gumroad product ID and checkout URL for BountyOps Pro.
+- License activation and checkout still require a live product and end-to-end purchase verification before release.
+
+
 ## 1.2.9 — 2026-12-09
 
 - Gate passive subdomain discovery behind an active Pro license.

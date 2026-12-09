@@ -13,7 +13,7 @@ BountyOps Browser Companion processes page information locally to help prepare s
 
 ## Network requests
 
-No captured page title, URL, note, selected text, or screenshot is sent to BountyOps, the extension author, or an analytics service. If and when Pro activation is configured, license verification sends the entered license key and public product ID to Gumroad. The current public configuration has no product ID or checkout URL, so purchase and activation are not live.
+No captured page title, URL, note, selected text, or screenshot is sent to BountyOps, the extension author, or an analytics service. When you manually start a Certificate Transparency lookup, the requested domain is sent to the public crt.sh service. When you enter a license key, the key and public product ID are sent to Gumroad for verification. The configured Gumroad product is currently unpublished, so checkout and paid activation are not yet available.
 
 ## User control
 
@@ -25,7 +25,7 @@ You choose when to capture selected text or a screenshot, copy a note, download 
 - `scripting`: read selected text in the active tab only after an explicit button press.
 - `storage`: save local preferences, scope profiles, templates, license state, and optional captures.
 - `clipboardWrite`: copy a note or JSON only when requested.
-- Gumroad host access: reserved for license verification after the seller configures Pro.
+- `https://api.gumroad.com/*`: license verification after you enter a key.
+- `https://crt.sh/*`: a domain lookup only after you press the discovery control.
 
 Scope matching is a convenience reminder based on hostnames. It is not authorization and does not model paths, IP ranges, every wildcard convention, or program-specific rules.
-

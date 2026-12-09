@@ -23,13 +23,13 @@ The extension does **not** run scanners, send requests to targets, read pages in
 4. Choose the extracted repository folder containing `manifest.json`.
 5. Pin the extension, open a normal HTTP/HTTPS page, and click the BountyOps icon.
 
-The extension is not yet published in a browser store. Updates from GitHub require downloading and loading the new folder, or using **Reload** after replacing local files.
+The extension is currently available as source from GitHub for manual installation. Microsoft Edge Add-ons is a no-fee store route; a developer account and store review are still required before it appears in the store. The Chrome Web Store requires a one-time developer registration fee. Updates from GitHub require downloading and loading the new folder, or using **Reload** after replacing local files.
 
-## Free and planned Pro
+## Free and Pro
 
-Free includes sanitized page references, local scope checks, selected text and screenshot capture on click, Markdown notes, and BountyOps JSON export.
+Free includes sanitized page references, one local scope profile, selected text and screenshot capture on click, Markdown notes, and BountyOps JSON export.
 
-Pro is planned to add multiple scope profiles, a local capture library (up to 200 entries), and up to 20 reusable templates. Checkout and license activation are not active until the owner configures the seller product; the popup will say so. The planned price is $10 one time. Client-side license checks are not tamper-proof.
+Pro adds user-triggered passive Certificate Transparency lookup, multiple local scope profiles, a local capture library (up to 200 entries), and up to 20 reusable templates. The proposed price is $10 one time. The Gumroad product is still a draft; checkout and license activation must be verified before the paid release. Client-side license checks are not tamper-proof.
 
 ## Data and privacy
 

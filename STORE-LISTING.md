@@ -16,9 +16,9 @@ The extension helps authorized security researchers turn a page they are reviewi
 
 Review the active hostname against locally saved include/exclude rules, add a research note, and choose whether to capture selected text or a visible screenshot. Copy a Markdown note or download JSON compatible with BountyOps.
 
-The extension removes URL credentials, query values, and fragments. It reads selected text and captures the visible tab only after the user presses the relevant button. It does not run scanners, send requests to targets, inspect pages in the background, collect browsing history, or upload capture data.
+The extension removes URL credentials, query values, and fragments. It reads selected text and captures the visible tab only after the user presses the relevant button. Passive Certificate Transparency lookups run only after an explicit user action and send the requested domain to crt.sh. The extension does not actively scan targets, inspect pages in the background, collect browsing history, or upload capture data. When license activation is used, the entered key and public product ID are sent to Gumroad for verification.
 
-Free features include sanitized references, one local scope profile, explicit-click text/screenshot capture, Markdown notes, and BountyOps JSON exports. Pro is planned to add additional scope profiles, a local capture library, and reusable templates. The proposed $10 one-time price, checkout, and license activation are not live until the seller configures and tests the product.
+Free features include sanitized references, one local scope profile, explicit-click text/screenshot capture, Markdown notes, and BountyOps JSON exports. Optional Pro features add user-triggered passive Certificate Transparency lookup, additional scope profiles, a local capture library, and reusable templates. The proposed price is $10 one time; Gumroad checkout is not live and activation has not been tested yet.
 
 For authorized security research only. A scope label is a reminder, not authorization or proof of a vulnerability. Review the current program rules before testing.
 
@@ -33,4 +33,3 @@ See [PRIVACY.md](PRIVACY.md). Page context is not sent to a server. When configu
 - Verified developer account, support contact, two-step verification, and reviewed privacy and checkout terms.
 
 Do not submit this listing until the store assets, terms, and payment disclosures match the final product.
-
