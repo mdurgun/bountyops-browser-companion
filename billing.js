@@ -1,9 +1,7 @@
-// Public configuration only. These values are deliberately blank until the
-// owner creates and verifies the BountyOps Pro product in the payment account.
-// Never place a private API or webhook secret in a browser extension.
+// Public configuration only. Gumroad product identifiers and checkout URLs are
+// intentionally client-visible. Never place private API or webhook secrets here.
 globalThis.BOUNTYOPS_BILLING = Object.freeze({
   provider: 'gumroad',
-  productId: '',
-  checkoutUrl: ''
+  productId: 'CICZ-6i4kel-qCSRuq-YjA==',
+  checkoutUrl: 'https://mdurgun.gumroad.com/l/bountyops-pro'
 });
-
